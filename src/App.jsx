@@ -15,6 +15,7 @@ const App = () => {
   return <div>
     <h1>{result}</h1>
     <p>- {today}</p>
+    <p>- {today}</p>
   </div>
 };
 
